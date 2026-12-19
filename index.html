@@ -1,345 +1,373 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ibrahim Wafiyudeen | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="/images/logofile.png" type="image/x-icon" />
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ibrahim Wafiyudeen | Junior Full Stack Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="shortcut icon" href="/images/logofile.png" type="image/x-icon" />
-  <!-- Fonts -->
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap"
-    rel="stylesheet">
-  <!-- AOS CSS -->
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-  <!-- AOS JS -->
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-</head>
-
-<body>
-  <header>
-    <div class="container">
-      <nav class="nav-bar">
-        <ul id="menu">
-          <li><a href="index.html">About</a></li>
-          <li><a href="/pages/contact.html">Contacts</a></li>
-          <li><a href="/pages/projects.html">Projects</a></li>
-        </ul>
-        <button class="hamburger" id="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </nav>
-    </div>
-  </header>
-  <main class="main">
-    <section class="hero">
-      <div class="welcome">
-        <h1 class="animated-text">
-          <span style="--i: 0">I</span>
-          <span style="--i: 1">b</span>
-          <span style="--i: 2">r</span>
-          <span style="--i: 3">a</span>
-          <span style="--i: 4">h</span>
-          <span style="--i: 5">i</span>
-          <span style="--i: 6">m</span>
-        </h1>
+  <body>
+    <header>
+      <div class="container">
+        <nav class="nav-bar">
+          <ul id="menu">
+            <li><a href="index.html">About</a></li>
+            <li><a href="/pages/contact.html">Contacts</a></li>
+            <li><a href="/pages/projects.html">Projects</a></li>
+          </ul>
+          <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
       </div>
-      <div class="profile-image">
-        <img src="/images/headshot_black_blazer_under_1mb.jpg" alt="Ibrahim Wafiyudeen in business attire"
-          id="img-profile" />
-        <div class="hero-content">
-          <h2 id="name" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-            Ibrahim Wafiyudeen
-          </h2>
-          <h3 id="role" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
-            Junior Full Stack Developer
-          </h3>
-          <div class="about">
-            <p id="bio">
-              Junior Full Stack Developer with practical experience delivering responsive web interfaces and API-driven
-              applications. Builds with React, TypeScript,
-              JavaScript, and Supabase, with experience integrating third-party services, deploying web products, and
-              collaborating through Git/GitHub workflows.
-              Delivered client websites and developed independent full-stack projects, including a live productivity
-              platform and marketplace.
-            </p>
-          </div>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="welcome">
+          <h1 class="animated-text">
+            <span style="--i: 0">I</span>
+            <span style="--i: 1">b</span>
+            <span style="--i: 2">r</span>
+            <span style="--i: 3">a</span>
+            <span style="--i: 4">h</span>
+            <span style="--i: 5">i</span>
+            <span style="--i: 6">m</span>
+          </h1>
         </div>
-      </div>
-    </section>
-    <br />
-    <section data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="300">
-      <h1 class="skills-heading">
-        TECHNICAL SKILLS
-      </h1>
-      <hr />
-      <!-- Systems foundations -->
-      <h2 class="skills-subheading">Systems Foundations</h2>
-      <div class="icons system-icons">
-        <div class="logo" id="python-logo">
-          <img src="/images/python-logo.svg" alt="python-logo" />
-          <p>PYTHON</p>
-        </div>
-        <div class="logo" id="linux-logo">
-          <img src="/images/linux-logo.svg" alt="linux-logo" />
-          <p>LINUX</p>
-        </div>
-        <div class="logo" id="aws-logo">
-          <img src="/images/aws-iam-logo.svg" alt="aws-logo" />
-          <p>AWS IAM</p>
-        </div>
-        <div class="logo" id="cli-logo">
-          <img src="/images/cli-logo.svg" alt="cli-logo" />
-          <p>CLI</p>
-        </div>
-      </div>
-
-      <!-- Learning Roadmap -->
-      <h2 class="skills-subheading">OpsWatch & Systems Learning Roadmap</h2>
-      <div class="icons roadmap-icons">
-        <div class="logo" id="docker-logo">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker-logo" />
-          <p>DOCKER</p>
-        </div>
-        <div class="logo" id="terraform-logo">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg"
-            alt="terraform-logo" />
-          <p>TERRAFORM</p>
-        </div>
-        <div class="logo" id="cicd-logo">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg"
-            alt="cicd-logo" />
-          <p>CI/CD</p>
-        </div>
-        <div class="logo" id="kubernetes-logo">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg"
-            alt="kubernetes-logo" />
-          <p>KUBERNETES</p>
-        </div>
-      </div>
-      <p class="roadmap-note">Linux administration, networking diagnostics, Docker, AWS, Terraform, GitHub Actions,
-        Prometheus, Grafana, and Kubernetes.</p>
-
-      <!-- Full-Stack Development -->
-      <h2 class="skills-subheading">Full-Stack Development</h2>
-      <div class="icons">
-        <div class="logo" id="javscript-logo">
-          <img src="/images/logos--javascript.svg" alt="javscript-logo" />
-          <p>JAVASCRIPT</p>
-        </div>
-        <div class="logo" id="typescript-logo">
-          <img src="/images/typescript.svg" alt="typescript-logo" />
-          <p>TYPESCRIPT</p>
-        </div>
-        <div class="logo" id="react-logo">
-          <img src="/images/logos--react.svg" alt="react-logo" />
-          <p>REACT.JS</p>
-        </div>
-        <div class="logo" id="node-logo">
-          <img src="/images/node-js.svg" alt="node-logo" />
-          <p>NODE.JS</p>
-        </div>
-        <div class="logo" id="express-logo">
-          <img src="/images/express.svg" alt="express-logo" />
-          <p>EXPRESS</p>
-        </div>
-        <div class="logo" id="tailwind-logo">
-          <img src="/images/devicon--tailwindcss.svg" alt="tailwind-logo" />
-          <p>TAILWIND CSS</p>
-        </div>
-        <div class="logo" id="postgresql-logo">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
-            alt="postgresql-logo" />
-          <p>POSTGRESQL</p>
-        </div>
-        <div class="logo" id="supabase-logo">
-          <img src="/images/supabase.svg" alt="supabase-logo" />
-          <p>SUPABASE</p>
-        </div>
-        <div class="logo" id="mongodb-logo">
-          <img src="/images/mongodb.svg" alt="mongodb-logo" />
-          <p>MONGODB</p>
-        </div>
-        <div class="logo" id="api-logo">
-          <img src="/images/rest-api.svg" alt="api-logo" />
-          <p>REST APIs</p>
-        </div>
-        <div class="logo" id="html-logo">
-          <img src="/images/logos--html-5.svg" alt="HTML5" />
-          <p>HTML5</p>
-        </div>
-        <div class="logo" id="css-logo">
-          <img src="/images/logos--css-3.svg" alt="CSS3" />
-          <p>CSS3</p>
-        </div>
-        <div class="logo" id="vite-logo">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite" />
-          <p>VITE</p>
-        </div>
-      </div>
-
-      <!-- Tooling & Workflows -->
-      <h2 class="skills-subheading">Tooling & Workflows</h2>
-      <div class="icons">
-        <div class="logo" id="git-logo">
-          <img src="/images/logos--git.svg" alt="git-logo" />
-          <p>GIT</p>
-        </div>
-        <div class="logo" id="github-logo">
-          <img src="/images/akar-icons--github-fill.png" alt="github-logo" />
-          <p>GITHUB</p>
-        </div>
-        <div class="logo" id="vercel-logo">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg"
-            alt="vercel-logo" />
-          <p>VERCEL</p>
-        </div>
-      </div>
-      <div class="skills-details">
-        <p><strong>Languages:</strong> Python, JavaScript (ES6+), TypeScript, SQL</p>
-        <p><strong>Frontend:</strong> React.js, Vite, Tailwind CSS, responsive web design, WordPress</p>
-        <p><strong>Backend & data:</strong> Node.js, Express.js, Supabase, MongoDB, PostgreSQL, REST APIs, OAuth</p>
-        <p><strong>Testing:</strong> Vitest, React Testing Library</p>
-        <p><strong>Cloud & deployment:</strong> Vercel, Netlify, serverless architecture, AWS IAM (foundational)</p>
-        <p><strong>Tools:</strong> Git, GitHub, Laragon, AI</p>
-      </div>
-    </section>
-  </main>
-
-  <section data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300" class="edu">
-    <div class="education">
-      <div>
-        <h1 class="education-heading">EDUCATION</h1>
-        <hr />
-
-        <h2>freeCodeCamp — Computer Software Engineering</h2>
-        <p>Nov 2024 – Present</p>
-        <ul>
-          <li>
-            Followed the recommended freeCodeCamp software engineering roadmap and learned through practice.
-          </li>
-          <li>
-            Skills: JavaScript, Python, HTML, CSS, Responsive Web Design
-          </li>
-        </ul>
-
-        <h2>edX — Harvard CS50x: Introduction to Computer Science</h2>
-        <p>Nov 2024 – Jan 2025</p>
-        <ul>
-          <li>
-            Completed the CS50 Introduction to Computer Science online course, covering computer programming
-            fundamentals.
-          </li>
-        </ul>
-
-        <h2>The Linux Foundation — Linux Basics and System Startup</h2>
-        <p>Aug 2026 – Present</p>
-        <ul>
-          <li>
-            Skills: Linux, CLI, File Structure
-          </li>
-        </ul>
-
-        <h2 class="cert">
-          Certifications:
-        </h2>
-        <ul class="cert-list">
-          <li>Responsive Web Design Certificate — freeCodeCamp</li>
-          <li>JavaScript Certificate — freeCodeCamp</li>
-          <li>Python Basics — freeCodeCamp</li>
-          <li>AWS Identity and Access Management Basics — AWS</li>
-        </ul>
-      </div>
-      <div class="freecodecamp-img">
-        <a href="https://www.freecodecamp.org" target="_blank"><img src="/images/freecodecamp-logo.png" alt="" /></a>
-      </div>
-    </div>
-  </section>
-  <section id="experience" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="300">
-    <h2>Experience</h2>
-    <hr>
-
-    <div class="experience-item">
-
-      <div class="experience-item">
-        <h3>Unit Foundation | Frontend Developer Intern (Remote) | Accra, Ghana</h3>
-        <p><em>Sep 2026 – Present</em></p>
-        <ul>
-          <li>Support the Technical & Operations Team with project planning, stakeholder coordination, task tracking,
-            and
-            documentation ahead of upcoming frontend projects.</li>
-        </ul>
-      </div>
-
-      <h3>DeeTek | Web Developer Intern | Tamale, Ghana</h3>
-      <p><em>Jun 2026 – Nov 2026</em></p>
-      <ul>
-        <li>Develop and maintain WordPress websites for SMEs in Ghana and beyond.</li>
-        <li>Build clean, modular React.js and TypeScript components in an Agile engineering environment.</li>
-        <li>Implement client web layouts and administrative interfaces to internal design specifications.</li>
-        <li>Maintain and refactor repository views alongside senior leads.</li>
-      </ul>
-    </div>
-
-  </section>
-
-  <!-- Availability Pitch Section -->
-  <section id="availability" class="availability-pitch" data-aos="fade-up" data-aos-duration="1000"
-    data-aos-delay="200">
-    <div class="availability-inner">
-      <span class="availability-tag">Let's Connect</span>
-      <h2>Building useful software through thoughtful engineering.</h2>
-      <p>Interested in my work or experience? Get in touch to discuss <strong>software engineering, frontend
-          development,
-          or full-stack projects</strong>.</p>
-      <a href="/pages/contact.html" class="availability-cta">Let's Talk →</a>
-    </div>
-  </section>
-
-  <footer>
-    <div class="container">
-      <div class="footer-content">
-        <div class="footer-content-brand">
-          <div class="mail">
-            <h3><em>Email</em>: ibrahimwafiyudeen@gmail.com</h3>
-          </div>
-          <div class="phone">
-            <h3><em>Phone</em>: +233 59 670 5736</h3>
-          </div>
-          <br />
-          <div class="social-media">
-            <div class="social-icons">
-              <a href="https://www.linkedin.com/in/ibrahim-wafiyudeen" target="_blank">
-                <img src="/images/skill-icons--linkedin.png" alt="" />
-              </a>
-              <a href="https://www.github.com/wafiyu227" target="_blank">
-                <img src="/images/akar-icons--github-fill.png" alt="" />
-              </a>
-              <a href="https://www.twitter.com/wafiyudeen5448" target="_blank">
-                <img src="/images/prime--twitter.png" alt="" />
-              </a>
-            </div>
-            <div class="copy">
-              <p>
-                &copy; <span id="date"></span> Ibrahim Wafiyudeen All rights
-                reserved
+        <div class="profile-image">
+          <img
+            src="/images/headshot_black_blazer_under_1mb.jpg"
+            alt="Ibrahim Wafiyudeen in business attire"
+            id="img-profile"
+          />
+          <div class="hero-content">
+            <h2
+              id="name"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="200"
+            >
+              Ibrahim Wafiyudeen
+            </h2>
+            <h3
+              id="role"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="400"
+            >
+            Full Stack Developer
+            </h3>
+            <div class="about">
+              <p id="bio">
+                Full Stack Developer with practical experience delivering
+                responsive web interfaces and API-driven applications. Builds
+                with React, TypeScript, JavaScript, and Supabase, with
+                experience integrating third-party services, deploying web
+                products, and collaborating through Git/GitHub workflows.
+                Delivered client websites and developed independent full-stack
+                projects, including a live productivity platform and
+                marketplace.
               </p>
             </div>
           </div>
         </div>
-      </div>
-    </div>
-  </footer>
-  <!-- Back to Top Button -->
-  <div class="back-to-top" id="backToTop">
-    <svg xmlns="http://www.w3.org/2000/svg" width="30px" height="30px" viewBox="0 0 8 8">
-      <path fill="#fff" d="M4 0C1.79 0 0 1.79 0 4s1.79 4 4 4s4-1.79 4-4s-1.79-4-4-4m0 1l3 3H5v3H3V4H1z" />
-    </svg>
-  </div>
-  <script src="script.js"></script>
-</body>
+      </section>
+      <br />
+      
 
+        <!-- Full-Stack Development -->
+        <h2 class="skills-subheading">Full-Stack Development</h2>
+        <div class="icons">
+          <div class="logo" id="javscript-logo">
+            <img src="/images/logos--javascript.svg" alt="javscript-logo" />
+            <p>JAVASCRIPT</p>
+          </div>
+          <div class="logo" id="typescript-logo">
+            <img src="/images/typescript.svg" alt="typescript-logo" />
+            <p>TYPESCRIPT</p>
+          </div>
+          <div class="logo" id="react-logo">
+            <img src="/images/logos--react.svg" alt="react-logo" />
+            <p>REACT.JS</p>
+          </div>
+          <div class="logo" id="node-logo">
+            <img src="/images/node-js.svg" alt="node-logo" />
+            <p>NODE.JS</p>
+          </div>
+          <div class="logo" id="express-logo">
+            <img src="/images/express.svg" alt="express-logo" />
+            <p>EXPRESS</p>
+          </div>
+          <div class="logo" id="tailwind-logo">
+            <img src="/images/devicon--tailwindcss.svg" alt="tailwind-logo" />
+            <p>TAILWIND CSS</p>
+          </div>
+          <div class="logo" id="postgresql-logo">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+              alt="postgresql-logo"
+            />
+            <p>POSTGRESQL</p>
+          </div>
+          <div class="logo" id="supabase-logo">
+            <img src="/images/supabase.svg" alt="supabase-logo" />
+            <p>SUPABASE</p>
+          </div>
+          <div class="logo" id="mongodb-logo">
+            <img src="/images/mongodb.svg" alt="mongodb-logo" />
+            <p>MONGODB</p>
+          </div>
+          <div class="logo" id="api-logo">
+            <img src="/images/rest-api.svg" alt="api-logo" />
+            <p>REST APIs</p>
+          </div>
+          <div class="logo" id="html-logo">
+            <img src="/images/logos--html-5.svg" alt="HTML5" />
+            <p>HTML5</p>
+          </div>
+          <div class="logo" id="css-logo">
+            <img src="/images/logos--css-3.svg" alt="CSS3" />
+            <p>CSS3</p>
+          </div>
+          <div class="logo" id="vite-logo">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg"
+              alt="Vite"
+            />
+            <p>VITE</p>
+          </div>
+        </div>
+
+        <!-- Tooling & Workflows -->
+        <h2 class="skills-subheading">Tooling & Workflows</h2>
+        <div class="icons">
+          <div class="logo" id="git-logo">
+            <img src="/images/logos--git.svg" alt="git-logo" />
+            <p>GIT</p>
+          </div>
+          <div class="logo" id="github-logo">
+            <img src="/images/akar-icons--github-fill.png" alt="github-logo" />
+            <p>GITHUB</p>
+          </div>
+          <div class="logo" id="vercel-logo">
+            <img
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg"
+              alt="vercel-logo"
+            />
+            <p>VERCEL</p>
+          </div>
+        </div>
+        <div class="skills-details">
+          <p>
+            <strong>Languages:</strong> Python, JavaScript (ES6+), TypeScript,
+            SQL
+          </p>
+          <p>
+            <strong>Frontend:</strong> React.js, Vite, Tailwind CSS, responsive
+            web design, WordPress
+          </p>
+          <p>
+            <strong>Backend & data:</strong> Node.js, Express.js, Supabase,
+            MongoDB, PostgreSQL, REST APIs, OAuth
+          </p>
+          <p><strong>Testing:</strong> Vitest, React Testing Library</p>
+          <p>
+            <strong>Cloud & deployment:</strong> Vercel, Netlify, serverless
+            architecture, AWS IAM (foundational)
+          </p>
+          <p><strong>Tools:</strong> Git, GitHub, Laragon, AI</p>
+        </div>
+      </section>
+    </main>
+
+    <section
+      data-aos="fade-up"
+      data-aos-duration="1000"
+      data-aos-delay="300"
+      class="edu"
+    >
+      <div class="education">
+        <div>
+          <h1 class="education-heading">EDUCATION</h1>
+          <hr />
+
+          <h2>freeCodeCamp — Computer Software Engineering</h2>
+          <p>Nov 2024 – Present</p>
+          <ul>
+            <li>
+              Followed the recommended freeCodeCamp software engineering roadmap
+              and learned through practice.
+            </li>
+            <li>
+              Skills: JavaScript, Python, HTML, CSS, Responsive Web Design
+            </li>
+          </ul>
+
+          <h2>edX — Harvard CS50x: Introduction to Computer Science</h2>
+          <p>Nov 2024 – Jan 2025</p>
+          <ul>
+            <li>
+              Completed the CS50 Introduction to Computer Science online course,
+              covering computer programming fundamentals.
+            </li>
+          </ul>
+
+          <h2>The Linux Foundation — Linux Basics and System Startup</h2>
+          <p>Aug 2026 – Present</p>
+          <ul>
+            <li>Skills: Linux, CLI, File Structure</li>
+          </ul>
+
+          <h2 class="cert">Certifications:</h2>
+          <ul class="cert-list">
+            <li>Responsive Web Design Certificate — freeCodeCamp</li>
+            <li>JavaScript Certificate — freeCodeCamp</li>
+            <li>Python Basics — freeCodeCamp</li>
+            <li>AWS Identity and Access Management Basics — AWS</li>
+          </ul>
+        </div>
+        <div class="freecodecamp-img">
+          <a href="https://www.freecodecamp.org" target="_blank"
+            ><img src="/images/freecodecamp-logo.png" alt=""
+          /></a>
+        </div>
+      </div>
+    </section>
+    <section
+      id="experience"
+      data-aos="zoom-in"
+      data-aos-duration="1000"
+      data-aos-delay="300"
+    >
+      <h2>Experience</h2>
+      <hr />
+
+      <div class="experience-item">
+        <div class="experience-item">
+          <h3>
+            Unit Foundation | Frontend Developer Intern (Remote) | Accra, Ghana
+          </h3>
+          <p><em>Sep 2026 – Present</em></p>
+          <ul>
+            <li>
+              Support the Technical & Operations Team with project planning,
+              stakeholder coordination, task tracking, and documentation ahead
+              of upcoming frontend projects.
+            </li>
+          </ul>
+        </div>
+
+        <h3>DeeTek | Web Developer Intern | Tamale, Ghana</h3>
+        <p><em>Jun 2026 – Nov 2026</em></p>
+        <ul>
+          <li>
+            Develop and maintain WordPress websites for SMEs in Ghana and
+            beyond.
+          </li>
+          <li>
+            Build clean, modular React.js and TypeScript components in an Agile
+            engineering environment.
+          </li>
+          <li>
+            Implement client web layouts and administrative interfaces to
+            internal design specifications.
+          </li>
+          <li>
+            Maintain and refactor repository views alongside senior leads.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Availability Pitch Section -->
+    <section
+      id="availability"
+      class="availability-pitch"
+      data-aos="fade-up"
+      data-aos-duration="1000"
+      data-aos-delay="200"
+    >
+      <div class="availability-inner">
+        <span class="availability-tag">Let's Connect</span>
+        <h2>Building useful software through thoughtful engineering.</h2>
+        <p>
+          Interested in my work or experience? Get in touch to discuss
+          <strong
+            >software engineering, frontend development, or full-stack
+            projects</strong
+          >.
+        </p>
+        <a href="/pages/contact.html" class="availability-cta">Let's Talk →</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-content-brand">
+            <div class="mail">
+              <h3><em>Email</em>: ibrahimwafiyudeen@gmail.com</h3>
+            </div>
+            <div class="phone">
+              <h3><em>Phone</em>: +233 59 670 5736</h3>
+            </div>
+            <br />
+            <div class="social-media">
+              <div class="social-icons">
+                <a
+                  href="https://www.linkedin.com/in/ibrahim-wafiyudeen"
+                  target="_blank"
+                >
+                  <img src="/images/skill-icons--linkedin.png" alt="" />
+                </a>
+                <a href="https://www.github.com/wafiyu227" target="_blank">
+                  <img src="/images/akar-icons--github-fill.png" alt="" />
+                </a>
+                <a
+                  href="https://www.twitter.com/wafiyudeen5448"
+                  target="_blank"
+                >
+                  <img src="/images/prime--twitter.png" alt="" />
+                </a>
+              </div>
+              <div class="copy">
+                <p>
+                  &copy; <span id="date"></span> Ibrahim Wafiyudeen All rights
+                  reserved
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="30px"
+        height="30px"
+        viewBox="0 0 8 8"
+      >
+        <path
+          fill="#fff"
+          d="M4 0C1.79 0 0 1.79 0 4s1.79 4 4 4s4-1.79 4-4s-1.79-4-4-4m0 1l3 3H5v3H3V4H1z"
+        />
+      </svg>
+    </div>
+    <script src="script.js"></script>
+  </body>
 </html>
