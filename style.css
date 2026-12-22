@@ -177,6 +177,94 @@ nav {
   max-width: 900px;
 }
 
+.opportunity-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: 1060px;
+  width: calc(100% - 40px);
+  margin: 28px auto 0;
+  padding: 20px 24px;
+  background: linear-gradient(110deg, rgba(56, 189, 248, 0.14), var(--glass-bg) 65%);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.opportunity-copy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.opportunity-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #10b981;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.opportunity-status::before {
+  content: '';
+  width: 9px;
+  height: 9px;
+  background: #10b981;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.65);
+}
+
+.opportunity-copy p {
+  color: var(--text-white);
+  font-size: 1rem;
+}
+
+.opportunity-cta {
+  flex-shrink: 0;
+  padding: 11px 24px;
+  background: var(--primary);
+  border-radius: 12px;
+  color: var(--bg-dark);
+  font-weight: 700;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.opportunity-cta:hover {
+  background: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(56, 189, 248, 0.2);
+}
+
+.opportunity-cta:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .opportunity-banner {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 16px;
+    padding: 18px;
+  }
+
+  .opportunity-copy {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .opportunity-cta {
+    text-align: center;
+  }
+}
+
 /* Skills section */
 .skills-heading {
   color: var(--primary);
