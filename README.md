@@ -1,23 +1,18 @@
 # Ibrahim Wafiyudeen — Portfolio
 
-A responsive personal portfolio presenting my software engineering experience, technical skills, education, and selected projects.
-
-## Built with
-
-- HTML
-- CSS
-- JavaScript
-
-## Live site
-
-[ibrahimwafiyudeen-portfolio.netlify.app](https://ibrahimwafiyudeen-portfolio.netlify.app/)
+A single-page portfolio built with Next.js, React, and CSS.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve this directory with any static web server.
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). To create and run a production build, use `npm run build` and `npm start`.
 
 ## Contact
 
-**Ibrahim Wafiyudeen**<br>
-ibrahimwafiyudeen@gmail.com<br>
+Ibrahim Wafiyudeen · ibrahimwafiyudeen@gmail.com
+
 [GitHub](https://github.com/wafiyu227) · [LinkedIn](https://www.linkedin.com/in/ibrahim-wafiyudeen)
