@@ -3,9 +3,21 @@
 import { useEffect, useState } from "react";
 
 const projects = [
-  { name: "Teama AI", description: "An AI powered workspace connecting Slack, Google Workspace, Jira, and Asana.", stack: "React · TypeScript · APIs", link: "https://teamaai.xyz", source: "https://github.com/wafiyu227/productivity-saas" },
-  { name: "Smart Market", description: "A peer to peer marketplace for local businesses and buyers.", stack: "React · Supabase · PostgreSQL", link: "https://smart-market-gamma.vercel.app/", source: "https://github.com/wafiyu227/Smart-Market" },
-  { name: "OpsWatch", description: "A Python CLI for service health checks and response time monitoring.", stack: "Python · CLI", source: "https://github.com/wafiyu227/OpsWatch" },
+  { name: "Teama AI", description: "An AI-powered productivity workspace that brings Slack, Google Workspace, Jira, and Asana into one experience. The project focuses on the frontend architecture and API-driven workflows that connect those services, including mapping complex data payloads into a consistent interface and supporting work that spans multiple platforms.", stack: ["React", "TypeScript", "Third-party APIs"], source: "https://github.com/wafiyu227/productivity-saas" },
+  { name: "Smart Market", description: "A responsive peer-to-peer marketplace built to help local businesses and buyers discover and manage listings. It supports account sign-in, listing data and image storage, and the core browsing experience, with client-side validation, search, and filtering to make it easier for buyers to find relevant products.", stack: ["React", "Supabase", "PostgreSQL"], source: "https://github.com/wafiyu227/Smart-Market" },
+  { name: "OpsWatch", description: "A Python command-line utility for checking whether services and URLs are healthy and measuring their HTTP response times. It provides an interactive menu, captures basic system information, stores health-check results in local logs, and reports errors clearly so users can understand when a check fails.", stack: ["Python", "Command-line interface", "HTTP monitoring"], source: "https://github.com/wafiyu227/OpsWatch" },
+];
+
+const certifications = [
+  { name: "Responsive Web Design Certificate", issuer: "freeCodeCamp", href: "https://www.freecodecamp.org/certification/ibrahimwafiyudeen/responsive-web-design" },
+  { name: "JavaScript Certificate", issuer: "freeCodeCamp", href: "https://www.freecodecamp.org/certification/ibrahimwafiyudeen/javascript-v9" },
+  { name: "Python Basics", issuer: "freeCodeCamp", href: "https://www.freecodecamp.org/ibrahimwafiyudeen" },
+  { name: "AWS Identity and Access Management Basics", issuer: "AWS Skill Builder", href: "https://skillbuilder.aws/learn/JUU8UTHZAC/aws-identity-and-access-management--architecture-and-terminology/GZNZAF17KZ" },
+];
+
+const courses = [
+  { name: "Harvard CS50x: Introduction to Computer Science", details: "edX · Nov 2024–Jan 2025" },
+  { name: "Linux Basics and System Startup", details: "The Linux Foundation · Aug 2026–Present" },
 ];
 
 const skillGroups = [
@@ -46,10 +58,10 @@ export default function Home() {
 
       <section className="content-section wrap" id="about">
         <p className="section-label">ABOUT</p><h2>Background</h2>
-        <div className="about-grid"><p className="about-copy">I&apos;m a full stack developer with experience building responsive websites and API driven applications. I&apos;m currently studying Natural Resources Management at UDS while growing through hands on projects and continuous learning.</p><div className="about-facts"><p className="section-label">EDUCATION</p><strong>BSc, Natural Resources Management</strong><span>University for Development Studies · 2026—2030</span><p className="section-label cert-label">CERTIFICATIONS</p><span>freeCodeCamp · AWS Skill Builder</span></div></div>
+        <div className="about-grid"><p className="about-copy">I&apos;m a full stack developer with experience building responsive websites and API driven applications. I&apos;m currently studying Natural Resources Management at UDS while growing through hands on projects and continuous learning.</p><div className="about-facts"><p className="section-label">EDUCATION</p><strong>BSc, Natural Resources Management</strong><span>University for Development Studies · 2026—2030</span><p className="section-label cert-label">CERTIFICATIONS</p><ul className="credential-list">{certifications.map((certification) => <li key={certification.name}><a href={certification.href} target="_blank" rel="noreferrer">{certification.name}</a><span>{certification.issuer}</span></li>)}</ul><p className="section-label courses-label">COURSES</p><ul className="credential-list course-list">{courses.map((course) => <li key={course.name}><strong>{course.name}</strong><span>{course.details}</span></li>)}</ul></div></div>
       </section>
 
-      <section className="content-section work-section" id="work"><div className="wrap"><p className="section-label">WORK</p><h2>Selected projects</h2><div className="project-list">{projects.map((project) => <article className="project-card" key={project.name}><div><h3>{project.name}<a href={project.link || project.source} target="_blank" rel="noreferrer" aria-label={`Open ${project.name}`}> ↗</a></h3><p>{project.description}</p><small>{project.stack}</small></div><div className="project-links">{project.link && <a href={project.link} target="_blank" rel="noreferrer">Live ↗</a>}<a href={project.source} target="_blank" rel="noreferrer">GitHub ↗</a></div></article>)}</div></div></section>
+      <section className="content-section work-section" id="work"><div className="wrap"><p className="section-label">WORK</p><h2>Selected projects</h2><div className="project-list">{projects.map((project) => <a className="project-card" key={project.name} href={project.source} target="_blank" rel="noreferrer" aria-label={`View ${project.name} on GitHub (opens in a new tab)`}><div className="project-copy"><h3>{project.name}<span aria-hidden="true"> ↗</span></h3><p>{project.description}</p></div><ul className="project-stack" aria-label={`${project.name} technology stack`}>{project.stack.map((technology) => <li key={technology}>{technology}</li>)}</ul></a>)}</div></div></section>
 
       <section className="content-section wrap" id="experience"><p className="section-label">EXPERIENCE</p><h2>Where I&apos;ve worked</h2><div className="experience-list"><article><div><h3>Unit Foundation</h3><p>Frontend Developer Intern · Remote</p></div><time>Sep 2026 — Present</time></article><article><div><h3>DeeTek</h3><p>Web Developer Intern · Tamale, Ghana</p></div><time>Jun 2026 — Nov 2026</time></article></div></section>
 
