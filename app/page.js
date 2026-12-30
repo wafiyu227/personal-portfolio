@@ -63,7 +63,26 @@ export default function Home() {
 
       <section className="content-section work-section" id="work"><div className="wrap"><p className="section-label">WORK</p><h2>Selected projects</h2><div className="project-list">{projects.map((project) => <a className="project-card" key={project.name} href={project.source} target="_blank" rel="noreferrer" aria-label={`View ${project.name} on GitHub (opens in a new tab)`}><div className="project-copy"><h3>{project.name}<span aria-hidden="true"> ↗</span></h3><p>{project.description}</p></div><ul className="project-stack" aria-label={`${project.name} technology stack`}>{project.stack.map((technology) => <li key={technology}>{technology}</li>)}</ul></a>)}</div></div></section>
 
-      <section className="content-section wrap" id="experience"><p className="section-label">EXPERIENCE</p><h2>Where I&apos;ve worked</h2><div className="experience-list"><article><div><h3>Unit Foundation</h3><p>Frontend Developer Intern · Remote</p></div><time>Sep 2026 — Present</time></article><article><div><h3>DeeTek</h3><p>Web Developer Intern · Tamale, Ghana</p></div><time>Jun 2026 — Nov 2026</time></article></div></section>
+      <section className="content-section wrap" id="experience"><p className="section-label">EXPERIENCE</p><h2>Where I&apos;ve worked</h2><div className="experience-list">
+        <article>
+          <div className="experience-heading"><div><h3>Unit Foundation</h3><p>Frontend Developer Intern · Remote, Accra, Ghana</p></div><time>Sep 2026 — Present</time></div>
+          <ul>
+            <li>Support the Technical &amp; Operations team with planning and preparation for upcoming frontend projects.</li>
+            <li>Coordinate with stakeholders, track tasks, and maintain project documentation to keep work and next steps visible to the team.</li>
+          </ul>
+          <p className="experience-outcome">This work helps the team stay aligned and organized as frontend initiatives move toward implementation.</p>
+        </article>
+        <article>
+          <div className="experience-heading"><div><h3>DeeTek</h3><p>Web Developer Intern · Tamale, Ghana</p></div><time>Jun 2026 — Nov 2026</time></div>
+          <ul>
+            <li>Develop and maintain WordPress websites for small and medium-sized businesses in Ghana and beyond.</li>
+            <li>Build clean, modular React and TypeScript components as part of an Agile engineering team.</li>
+            <li>Implement client website layouts and administrative interfaces to internal design specifications.</li>
+            <li>Maintain and refactor repository views in collaboration with senior leads.</li>
+          </ul>
+          <p className="experience-outcome">Contribute to the delivery and ongoing maintenance of client websites and interfaces while keeping the codebase easier to work with.</p>
+        </article>
+      </div></section>
 
       <section className="content-section skills-section" id="skills"><div className="wrap"><p className="section-label">SKILLS</p><h2>Technologies</h2><div className="skill-groups">{skillGroups.map(([group, ...items]) => <div className="skill-row" key={group}><span>{group}</span><p>{items.join("   ·   ")}</p></div>)}</div></div></section>
 
