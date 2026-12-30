@@ -53,7 +53,7 @@ export default function Home() {
         <h1 id="hero-title">Ibrahim<br /><span>Wafiyudeen</span></h1>
         <p className="hero-role">FULL STACK DEVELOPER</p>
         <p className="hero-intro">I build useful web experiences, from thoughtful interfaces to the systems behind them.</p>
-        <div className="hero-actions"><a className="button button-primary" href="#work">View projects <span>↓</span></a><a className="button button-quiet" href="/resume.pdf" download>Resume</a></div>
+        <div className="hero-actions"><a className="button button-primary" href="#work">View projects <span>↓</span></a><a className="button button-quiet" href="/resume.pdf" target="_blank" rel="noreferrer" aria-label="View or download my CV">View CV</a></div>
       </section>
 
       <section className="content-section wrap" id="about">
